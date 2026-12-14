@@ -8,6 +8,7 @@ import { ContentRating } from "@paperback/types";
 
 // Extension configuration constants
 export const DOMAIN = "https://demonicscans.org";
+
 export const LANGUAGE = "en";
 export const DEFAULT_CONTENT_RATING = ContentRating.MATURE;
 
