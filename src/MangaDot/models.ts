@@ -3,7 +3,7 @@
 
 import { type Tag } from "@paperback/types";
 
-export const DOMAIN = "https://mangadot.net";
+export const DOMAIN = "https://mangadot.to";
 
 export const STATUS: Tag[] = [
   {
